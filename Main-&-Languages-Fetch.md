@@ -1,5 +1,3 @@
-# API Endpoint's Wiki 📖
-
 ### Fetch home page
 
 ```
