@@ -10,7 +10,7 @@ The response is in json format
 https://movierulz.vercel.app/<language>
 ```
 
- |Type     | Description                |
+ |Language| Description                |
 | :------- | :------------------------- |
  |`telugu` | To fetch for telugu movies |
  |`hindi` | To fetch for hindi movies |
