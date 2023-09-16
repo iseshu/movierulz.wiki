@@ -3,13 +3,13 @@
 ```
 https://movierulz.vercel.app/
 ```
-The response is in json format
+The response is in json format.
 
 ### Fetch from different pages 
 ```
-https://movierulz.vercel.app/<language>
+https://movierulz.vercel.app/<language>/<pageno>
 ```
-
+Page no default is 1.
  |Language| Description                |
 | :------- | :------------------------- |
  |`telugu` | To fetch for telugu movies |
